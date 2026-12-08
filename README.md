@@ -14,14 +14,14 @@ x install browsh
 
 ## Code insight
 
-Total: **25,197** lines of code across **67** files in the top 5 languages.
+Total: **25,220** lines of code across **67** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 18,052 | 0 | 6 | 4 |
 | Go | 3,525 | 208 | 435 | 28 |
 | JavaScript | 2,951 | 409 | 297 | 26 |
-| Bash | 320 | 25 | 51 | 6 |
+| Bash | 342 | 25 | 53 | 6 |
 | Css | 81 | 13 | 15 | 3 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.8.3` (2024-01-29)
-- **Last commit**: 2026-11-02
+- **Last commit**: 2026-12-08
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 19,147 · **Forks**: 480 · **Open issues**: 439 · **Contributors**: 32
+- **Stars**: 19,150 · **Forks**: 480 · **Open issues**: 439 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 44 · **Merged PRs**: 63 · **Open PRs**: 14 · **Closed issues**: 212 · **Open issues**: 227 · **Commits**: 430
+- **Releases**: 44 · **Merged PRs**: 64 · **Open PRs**: 13 · **Closed issues**: 212 · **Open issues**: 227 · **Commits**: 431
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 1 | 1 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 1 | 1 | 1 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 1 | 1 | 1 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 1 | 1 | 2 | 0 | 0 |
-| 360d | 2025-12-11 | 0 | 1 | 1 | 2 | 4 | 0 |
-| last720d | 2024-12-16 | 0 | 2 | 2 | 12 | 15 | 3 |
+| 30d | 2026-11-08 | 0 | 1 | 0 | 1 | 0 | 1 |
+| last60d | 2026-10-09 | 0 | 2 | 0 | 1 | 0 | 2 |
+| 90d | 2026-09-09 | 0 | 2 | 0 | 1 | 0 | 2 |
+| last180d | 2026-06-11 | 0 | 2 | 0 | 2 | 0 | 2 |
+| 360d | 2025-12-13 | 0 | 2 | 0 | 2 | 4 | 2 |
+| last720d | 2024-12-18 | 0 | 3 | 1 | 12 | 15 | 4 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for browsh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:53:55Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:19:37Z._
