@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 19,148 · **Forks**: 483 · **Open issues**: 439 · **Contributors**: 34
+- **Stars**: 19,147 · **Forks**: 483 · **Open issues**: 439 · **Contributors**: 34
 
 ## Totals (cumulative)
 
@@ -58,18 +58,27 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 2 | 2 | 0 | 0 | 2 |
-| last60d | 2026-10-27 | 0 | 3 | 2 | 1 | 0 | 3 |
-| 90d | 2026-09-27 | 0 | 3 | 2 | 1 | 0 | 3 |
-| last180d | 2026-06-29 | 0 | 3 | 2 | 2 | 0 | 3 |
-| 360d | 2025-12-31 | 0 | 3 | 2 | 2 | 4 | 3 |
-| last720d | 2025-01-05 | 0 | 4 | 3 | 11 | 15 | 5 |
+| 30d | 2026-11-27 | 0 | 2 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-28 | 0 | 3 | 2 | 1 | 0 | 3 |
+| 90d | 2026-09-28 | 0 | 3 | 2 | 1 | 0 | 3 |
+| last180d | 2026-06-30 | 0 | 3 | 2 | 2 | 0 | 3 |
+| 360d | 2026-01-01 | 0 | 3 | 2 | 2 | 4 | 3 |
+| last720d | 2025-01-06 | 0 | 4 | 3 | 11 | 15 | 5 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [browsh-1.8.3.xpi](https://github.com/browsh-org/browsh/releases/download/v1.8.3/browsh-1.8.3.xpi) | 772.9 KiB | `other` |
+
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/browsh). **11** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `1.8.3` | ✅ latest |
+| Void | `1.6.4` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +89,4 @@ Install metadata for browsh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:43:54Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:36:52Z._
